@@ -1,6 +1,10 @@
 # Incident Command Mesh
 
+[![Validate](https://github.com/EaCognitive/incident-command-mesh/actions/workflows/validate.yml/badge.svg)](https://github.com/EaCognitive/incident-command-mesh/actions/workflows/validate.yml)
+
 Reference architecture for an incident-response mesh built with Google ADK, A2A, and MCP.
+
+![Incident Command Mesh overview](docs/incident-command-mesh-overview.svg)
 
 This sample shows how to structure a multi-agent system with explicit boundaries:
 
@@ -60,6 +64,11 @@ flowchart LR
     TelemetryMCP --> Alerts[(active_incidents.json)]
     RunbookMCP --> Runbooks[(runbooks/*.md)]
     MemoryMCP --> Postmortems[(postmortems.json)]
+
+    Telemetry -. findings .-> Orchestrator
+    Runbook -. guidance .-> Orchestrator
+    Memory -. history .-> Orchestrator
+    Planner -. plan .-> Orchestrator
 
     Orchestrator --> Approval[Approval gate]
     Approval --> Artifact[Executive incident brief]

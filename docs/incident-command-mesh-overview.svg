@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Incident Command Mesh Overview</title>
+  <desc id="desc">Architecture overview showing an ADK incident commander coordinating A2A specialists, MCP servers, and domain data with an approval gate and final artifacts.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 28px Arial, sans-serif; fill: #102a43; }
+      .subtitle { font: 400 16px Arial, sans-serif; fill: #475569; }
+      .section-label { font: 700 16px Arial, sans-serif; fill: #102a43; }
+      .node-text { font: 600 15px Arial, sans-serif; fill: #102a43; text-anchor: middle; dominant-baseline: middle; }
+      .small-text { font: 500 14px Arial, sans-serif; fill: #102a43; text-anchor: middle; dominant-baseline: middle; }
+      .control { fill: #ffffff; stroke: #d4a72c; stroke-width: 3; }
+      .collab { fill: #ffffff; stroke: #4a90e2; stroke-width: 3; }
+      .access { fill: #ffffff; stroke: #48a868; stroke-width: 3; }
+      .data { fill: #ffffff; stroke: #94a3b8; stroke-width: 3; }
+      .user { fill: #ffffff; stroke: #102a43; stroke-width: 3; }
+      .flow { stroke: #0f172a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke: #7c3aed; stroke-width: 2.5; stroke-dasharray: 8 6; fill: none; marker-end: url(#arrow); }
+      .border { fill: none; stroke: #cbd5e1; stroke-width: 2; rx: 20; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="620" rx="24"/>
+  <text class="title" x="60" y="52">Incident Command Mesh</text>
+  <text class="subtitle" x="60" y="82">ADK orchestration, A2A collaboration, MCP-scoped access</text>
+
+  <rect class="border" x="40" y="120" width="1120" height="170" rx="24"/>
+  <text class="section-label" x="60" y="148">Control + Collaboration</text>
+
+  <rect class="user" x="70" y="180" width="170" height="64" rx="14"/>
+  <text class="node-text" x="155" y="212">On-call Engineer</text>
+
+  <rect class="control" x="300" y="170" width="220" height="84" rx="16"/>
+  <text class="node-text" x="410" y="198">ADK Incident</text>
+  <text class="node-text" x="410" y="222">Commander</text>
+
+  <rect class="collab" x="600" y="130" width="170" height="64" rx="14"/>
+  <text class="node-text" x="685" y="162">Telemetry</text>
+
+  <rect class="collab" x="810" y="130" width="170" height="64" rx="14"/>
+  <text class="node-text" x="895" y="162">Runbook</text>
+
+  <rect class="collab" x="600" y="220" width="170" height="64" rx="14"/>
+  <text class="node-text" x="685" y="252">Incident Memory</text>
+
+  <rect class="collab" x="810" y="220" width="170" height="64" rx="14"/>
+  <text class="node-text" x="895" y="252">Planner</text>
+
+  <path class="flow" d="M 240 212 L 300 212"/>
+  <path class="flow" d="M 520 190 L 600 162"/>
+  <path class="flow" d="M 520 206 L 810 162"/>
+  <path class="flow" d="M 520 220 L 600 252"/>
+  <path class="flow" d="M 520 236 L 810 252"/>
+
+  <path class="dashed" d="M 685 194 L 685 205 L 520 205"/>
+  <path class="dashed" d="M 895 194 L 895 205 L 520 205"/>
+  <path class="dashed" d="M 685 220 L 685 218 L 520 218"/>
+  <path class="dashed" d="M 810 252 L 780 252 L 780 232 L 520 232"/>
+
+  <rect class="border" x="40" y="320" width="1120" height="170" rx="24"/>
+  <text class="section-label" x="60" y="348">Access + Data</text>
+
+  <rect class="access" x="600" y="360" width="170" height="64" rx="14"/>
+  <text class="node-text" x="685" y="392">Telemetry MCP</text>
+
+  <rect class="access" x="810" y="360" width="170" height="64" rx="14"/>
+  <text class="node-text" x="895" y="392">Runbook MCP</text>
+
+  <rect class="access" x="1010" y="360" width="130" height="64" rx="14"/>
+  <text class="small-text" x="1075" y="392">Memory MCP</text>
+
+  <rect class="data" x="560" y="470" width="170" height="64" rx="14"/>
+  <text class="small-text" x="645" y="502">Metrics Snapshot</text>
+
+  <rect class="data" x="750" y="470" width="170" height="64" rx="14"/>
+  <text class="small-text" x="835" y="502">Active Incidents</text>
+
+  <rect class="data" x="940" y="470" width="140" height="64" rx="14"/>
+  <text class="small-text" x="1010" y="502">Runbooks</text>
+
+  <rect class="data" x="1090" y="470" width="90" height="64" rx="14"/>
+  <text class="small-text" x="1135" y="502">History</text>
+
+  <path class="flow" d="M 685 284 L 685 360"/>
+  <path class="flow" d="M 895 194 L 895 360"/>
+  <path class="flow" d="M 685 424 L 645 470"/>
+  <path class="flow" d="M 685 424 L 835 470"/>
+  <path class="flow" d="M 895 424 L 1010 470"/>
+  <path class="flow" d="M 1075 424 L 1135 470"/>
+
+  <rect class="border" x="40" y="520" width="480" height="70" rx="24"/>
+  <text class="section-label" x="60" y="548">Output</text>
+  <rect class="control" x="220" y="535" width="130" height="40" rx="12"/>
+  <text class="small-text" x="285" y="555">Approval Gate</text>
+  <rect class="control" x="380" y="535" width="110" height="40" rx="12"/>
+  <text class="small-text" x="435" y="555">Brief + JSON</text>
+  <path class="flow" d="M 410 254 L 410 535"/>
+  <path class="flow" d="M 350 555 L 380 555"/>
+</svg>
