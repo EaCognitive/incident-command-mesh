@@ -1,0 +1,43 @@
+[
+  {
+    "incident_id": "INC-1742",
+    "service": "checkout-api",
+    "symptom": "latency spike after release and elevated database connections",
+    "summary": "A connection pool regression in a new checkout release caused saturation under peak traffic.",
+    "what_worked": [
+      "froze deploys immediately",
+      "rolled back to the prior release",
+      "verified cache hit ratio recovery after rollback"
+    ],
+    "what_failed": [
+      "global cache flush amplified load",
+      "waiting for more data delayed rollback by 18 minutes"
+    ]
+  },
+  {
+    "incident_id": "INC-1689",
+    "service": "payment-api",
+    "symptom": "error spike from retry storm and dependency throttling",
+    "summary": "Aggressive retries turned a provider slowdown into a broad payment incident.",
+    "what_worked": [
+      "rate-limited retries",
+      "shifted a portion of traffic to the healthy provider route"
+    ],
+    "what_failed": [
+      "manual credential rotation was attempted too early"
+    ]
+  },
+  {
+    "incident_id": "INC-1611",
+    "service": "checkout-api",
+    "symptom": "cache degradation and rising checkout latency",
+    "summary": "A malformed cache key rollout collapsed hit ratio and pushed traffic to the database.",
+    "what_worked": [
+      "reverted the cache key format",
+      "enabled request back-pressure on retries"
+    ],
+    "what_failed": [
+      "blanket invalidation widened the blast radius"
+    ]
+  }
+]

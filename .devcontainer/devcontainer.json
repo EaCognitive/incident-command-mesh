@@ -1,0 +1,24 @@
+{
+  "name": "adk2-a2a-mcp-incident-mesh",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "bierner.markdown-mermaid"
+      ]
+    }
+  },
+  "postCreateCommand": "pip install -r requirements.txt",
+  "forwardPorts": [8000, 8101, 8102, 8103, 8104],
+  "portsAttributes": {
+    "8000": {"label": "orchestrator"},
+    "8101": {"label": "telemetry"},
+    "8102": {"label": "runbook"},
+    "8103": {"label": "memory"},
+    "8104": {"label": "planner"}
+  }
+}

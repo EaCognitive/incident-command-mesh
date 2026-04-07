@@ -1,0 +1,20 @@
+[
+  {
+    "incident_id": "INC-2044",
+    "service": "checkout-api",
+    "severity": "sev-1",
+    "symptom": "p95 latency and error rate spike",
+    "first_seen_utc": "2026-04-07T00:51:00Z",
+    "region": "us-central1",
+    "current_status": "investigating"
+  },
+  {
+    "incident_id": "INC-2045",
+    "service": "search-api",
+    "severity": "sev-3",
+    "symptom": "minor relevance regression",
+    "first_seen_utc": "2026-04-07T00:28:00Z",
+    "region": "global",
+    "current_status": "monitoring"
+  }
+]

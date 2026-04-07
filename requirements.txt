@@ -1,0 +1,7 @@
+google-adk[a2a]
+mcp
+uvicorn
+starlette
+python-dotenv
+pydantic
+httpx
